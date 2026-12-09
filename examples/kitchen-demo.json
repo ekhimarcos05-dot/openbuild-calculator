@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "project": {
+    "id": "776a261f-8b3d-42b7-bad4-c14eb812dbca",
+    "name": "Reforma de cocina · DEMO",
+    "client": "Cliente ficticio / Fictional client",
+    "extra": 180,
+    "margin": 20,
+    "tax": 21,
+    "lines": [
+      {
+        "id": "cb1a2c0f-b56c-4290-b544-6b1e3857f0c6",
+        "name": "Pavimento / Flooring",
+        "unit": "m²",
+        "quantity": 24,
+        "material": 28,
+        "waste": 10,
+        "hours": 16,
+        "rate": 24
+      },
+      {
+        "id": "7436032b-c355-4a55-8e0d-a12e57bee451",
+        "name": "Pintura / Painting",
+        "unit": "m²",
+        "quantity": 48,
+        "material": 4.5,
+        "waste": 5,
+        "hours": 12,
+        "rate": 24
+      },
+      {
+        "id": "2c2c5e55-1b32-4aa7-9d69-963172b4d902",
+        "name": "Instalación / Installation",
+        "unit": "ud",
+        "quantity": 1,
+        "material": 320,
+        "waste": 0,
+        "hours": 8,
+        "rate": 30
+      }
+    ]
+  }
+}
